@@ -1,0 +1,96 @@
+header{
+    display: flex ;
+   align-items: center;
+   justify-content: space-evenly;
+    gap: 700px;
+   margin-top: 20px;
+}
+nav{
+display: flex;
+justify-content: space-around;
+gap: 50px;
+
+}
+a{
+    color: rgb(210, 207, 207);
+text-decoration: none;
+font-size: 25px;
+}
+a:hover{
+    color: black;
+}
+.box{
+    display: flex;
+    justify-content: space-around;
+    gap: 70px;
+    margin-left: 20px;
+
+}
+.div1{
+    width: 440px;
+    height: 292px;
+    margin: auto;
+   margin-left: 120px;
+}
+p{
+    font-size: 20px;
+}
+button:active{
+    background-color: rgb(70, 70, 197);
+}
+button{
+    color: aliceblue;
+    border: none;
+    border-radius: 35px;
+    height: 40px;
+    width: 150px;
+    background-color: rgb(214, 212, 212);
+}
+img{
+    margin: auto;
+    margin-top: 40px;
+}
+.div2{
+    width: 952px;
+    height: 179px;
+    text-align: center;
+   margin-bottom: 50px;
+    margin: auto;
+    padding: auto;
+}
+.div3{
+    background-color: #E7E7E7;
+    width: 380px;
+    height: 350px;
+    padding: 15px;
+    border-radius: 20px;
+    padding-left: 30px;
+    
+}
+.div3 h1{
+    font-size: 30px;
+}
+.box2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-left: 145px;
+}
+.box2 .div3:hover{
+  background-color: rgb(105, 105, 235);
+}
+
+.g1{
+    width: 200px;
+    height: 56px;
+    text-align: center;
+    border-radius: 55px;
+    margin-top: 50px;
+    border: 2px solid black;
+    background-color: #E7E7E7;
+  color: black;
+margin-left: 750px;
+}
+.g1:active{
+    background-color: rgb(105, 105, 235);
+}
